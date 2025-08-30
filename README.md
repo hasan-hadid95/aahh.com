@@ -1,2 +1,13 @@
-# aahh.com
-Personnes qui veulent améliorer leurs connaissances financières. Concept : Une plateforme de médias sociaux qui se concentre sur l'apprentissage et le partage de connaissances sur l'éducation financière.
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon premier site Cloudflare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Bienvenue sur mon site</h1>
+  <!-- Ceci est un commentaire -->
+  <p>Ceci est mon premier site hébergé avec Cloudflare Pages 🎉</p>
+</body>
+</html>
